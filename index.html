@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garimpo Shop - Melhores Ofertas Inteligentes</title>
+    <meta name="description" content="A maior comunidade de achadinhos do Brasil. Receba ofertas selecionadas por IA diretamente no seu WhatsApp.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#0066FF', // Azul vibrante da logo
+                            foreground: '#ffffff',
+                        },
+                        background: '#0a0a0a',
+                        foreground: '#ffffff',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'marquee': 'marquee 40s linear infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: '0.5' },
+                            '50%': { opacity: '0.8' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: white;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .animate-marquee {
+            display: flex;
+            width: fit-content;
+            animation: marquee 40s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .carousel-container {
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            display: flex;
+            gap: 1.5rem;
+            padding: 1rem 0;
+            scroll-snap-type: x mandatory;
+        }
+        .carousel-container::-webkit-scrollbar {
+            display: none;
+        }
+        .carousel-item {
+            scroll-snap-align: start;
+            flex-shrink: 0;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary/30">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-xl border-b border-white/5">
+        <div class="container max-w-6xl mx-auto h-20 flex items-center justify-between px-6">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20 bg-primary/10 shadow-[0_0_20px_rgba(0,102,255,0.2)]">
+                    <img src="https://i.postimg.cc/hGvkrsgG/Whats-App-Image-2026-04-23-at-19-42-55.jpg" alt="Clic Shop Logo" class="w-full h-full object-cover">
+                </div>
+                <span class="font-black text-2xl tracking-tighter uppercase">
+                    <span class="text-white">Garimpo</span> <span class="text-primary">Shop</span>
+                </span>
+            </div>
+            <a 
+                href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30"
+                target="_blank"
+                class="flex items-center gap-3 bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-full text-sm font-black transition-all shadow-[0_0_30px_-10px_rgba(0,102,255,0.5)] active:scale-95 uppercase tracking-tighter"
+            >
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Entrar no Grupo</span>
+                <span class="sm:hidden">Entrar</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-44 pb-32 px-4 overflow-hidden bg-grid-pattern">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-full -z-10 pointer-events-none">
+                <div class="absolute top-20 left-0 w-96 h-96 bg-primary/10 blur-[120px] rounded-full animate-pulse"></div>
+                <div class="absolute bottom-20 right-0 w-96 h-96 bg-blue-500/5 blur-[120px] rounded-full animate-pulse" style="animation-delay: 1s"></div>
+            </div>
+
+            <div class="container max-w-6xl mx-auto">
+                <div class="flex flex-col items-center text-center space-y-12">
+                    <div class="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-primary/5 text-primary text-xs font-black uppercase tracking-[0.2em] border border-primary/20 backdrop-blur-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary/40 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                        </span>
+                        O Futuro das Ofertas Inteligentes
+                    </div>
+
+                    <h1 class="font-black text-5xl md:text-7xl lg:text-8xl leading-[0.9] tracking-tighter text-white max-w-4xl">
+                        Economize com <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-blue-400 to-cyan-500">Inteligência</span> no Garimpo Shop.
+                    </h1>
+
+                    <p class="text-slate-400 text-xl md:text-2xl max-w-2xl leading-relaxed font-medium">
+                        A maior comunidade de achadinhos do Brasil. Receba ofertas selecionadas por IA diretamente no seu WhatsApp.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center gap-6 pt-8 w-full max-w-2xl justify-center">
+                        <a 
+                            href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30"
+                            target="_blank"
+                            class="w-full sm:w-auto flex items-center justify-center gap-4 bg-primary hover:bg-primary/90 text-white px-10 py-6 rounded-full font-black text-2xl shadow-[0_0_50px_-12px_rgba(0,102,255,0.5)] transition-all hover:-translate-y-1 active:scale-95 group"
+                        >
+                            <i data-lucide="message-circle" class="w-8 h-8 group-hover:rotate-12 transition-transform"></i>
+                            QUERO ENTRAR AGORA
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="py-12 border-y border-white/5 bg-black/40 backdrop-blur-sm">
+            <div class="container max-w-6xl mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center space-y-1">
+                        <p class="text-primary font-black text-3xl md:text-4xl">50k+</p>
+                        <p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Usuários Ativos</p>
+                    </div>
+                    <div class="text-center space-y-1">
+                        <p class="text-primary font-black text-3xl md:text-4xl">200+</p>
+                        <p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Ofertas Diárias</p>
+                    </div>
+                    <div class="text-center space-y-1">
+                        <p class="text-primary font-black text-3xl md:text-4xl">R$ 1M+</p>
+                        <p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Economia Gerada</p>
+                    </div>
+                    <div class="text-center space-y-1">
+                        <p class="text-primary font-black text-3xl md:text-4xl">15+</p>
+                        <p class="text-slate-500 text-xs uppercase font-bold tracking-widest">Lojas Parceiras</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase -->
+        <section class="py-24 bg-background">
+            <div class="container max-w-6xl mx-auto px-6">
+                <div class="mb-12 space-y-4">
+                    <h2 class="text-primary font-black tracking-[0.2em] uppercase text-sm">Ofertas em Destaque</h2>
+                    <h3 class="font-black text-4xl md:text-5xl text-white leading-none">O que está rolando agora</h3>
+                </div>
+                
+                <div class="carousel-container no-scrollbar">
+                    <div class="carousel-item w-full sm:w-1/2 md:w-1/3 lg:w-1/4">
+                        <div class="group relative overflow-hidden rounded-[2.5rem] border border-white/5 bg-white/5 aspect-[4/5] transition-all duration-500 hover:border-primary/50">
+                            <img src="https://i.postimg.cc/rp3nYpc7/Whats-App-Image-2026-04-24-at-20-00-36.jpg" alt="Oferta 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                                <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30" target="_blank" class="w-full bg-primary text-white py-3 rounded-xl font-bold text-center block shadow-lg">Ver no WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item w-full sm:w-1/2 md:w-1/3 lg:w-1/4">
+                        <div class="group relative overflow-hidden rounded-[2.5rem] border border-white/5 bg-white/5 aspect-[4/5] transition-all duration-500 hover:border-primary/50">
+                            <img src="https://i.postimg.cc/g0QSB0dC/Whats-App-Image-2026-04-24-at-20-00-50.jpg" alt="Oferta 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                                <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30" target="_blank" class="w-full bg-primary text-white py-3 rounded-xl font-bold text-center block shadow-lg">Ver no WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item w-full sm:w-1/2 md:w-1/3 lg:w-1/4">
+                        <div class="group relative overflow-hidden rounded-[2.5rem] border border-white/5 bg-white/5 aspect-[4/5] transition-all duration-500 hover:border-primary/50">
+                            <img src="https://i.postimg.cc/MGNPrGxh/Whats-App-Image-2026-04-24-at-20-01-02.jpg" alt="Oferta 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                                <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30" target="_blank" class="w-full bg-primary text-white py-3 rounded-xl font-bold text-center block shadow-lg">Ver no WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item w-full sm:w-1/2 md:w-1/3 lg:w-1/4">
+                        <div class="group relative overflow-hidden rounded-[2.5rem] border border-white/5 bg-white/5 aspect-[4/5] transition-all duration-500 hover:border-primary/50">
+                            <img src="https://i.postimg.cc/mrJX6rBs/Whats-App-Image-2026-04-24-at-20-01-33.jpg" alt="Oferta 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                                <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30" target="_blank" class="w-full bg-primary text-white py-3 rounded-xl font-bold text-center block shadow-lg">Ver no WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <section class="bg-primary py-6 overflow-hidden">
+            <div class="animate-marquee">
+                <div class="flex items-center gap-16 px-8 text-white font-black uppercase tracking-tighter">
+                    <span class="flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5"></i> Ofertas Flash</span>
+                    <span class="flex items-center gap-2"><i data-lucide="bot" class="w-5 h-5"></i> Rastreamento IA</span>
+                    <span class="flex items-center gap-2"><i data-lucide="shopping-cart" class="w-5 h-5"></i> Achadinhos Shopee</span>
+                    <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5"></i> Links Seguros</span>
+                </div>
+                <div class="flex items-center gap-16 px-8 text-white font-black uppercase tracking-tighter">
+                    <span class="flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5"></i> Ofertas Flash</span>
+                    <span class="flex items-center gap-2"><i data-lucide="bot" class="w-5 h-5"></i> Rastreamento IA</span>
+                    <span class="flex items-center gap-2"><i data-lucide="shopping-cart" class="w-5 h-5"></i> Achadinhos Shopee</span>
+                    <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-5 h-5"></i> Links Seguros</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="py-32 bg-black relative">
+            <div class="container max-w-6xl mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-20 space-y-6">
+                    <h2 class="text-primary font-black tracking-[0.2em] uppercase text-sm">Por que somos diferentes</h2>
+                    <h3 class="font-black text-4xl md:text-6xl text-white leading-tight">Tecnologia a favor do seu bolso</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="group p-10 rounded-[3rem] bg-white/5 border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-500">
+                            <i data-lucide="bot" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-black text-2xl mb-4 text-white uppercase tracking-tighter">IA Rastreadora</h4>
+                        <p class="text-slate-400 leading-relaxed text-sm font-medium">Nossa IA monitora preços 24h por dia para encontrar os maiores descontos.</p>
+                    </div>
+                    <div class="group p-10 rounded-[3rem] bg-white/5 border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-500">
+                            <i data-lucide="eye" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-black text-2xl mb-4 text-white uppercase tracking-tighter">Curadoria</h4>
+                        <p class="text-slate-400 leading-relaxed text-sm font-medium">Selecionamos apenas produtos de qualidade e com boas avaliações.</p>
+                    </div>
+                    <div class="group p-10 rounded-[3rem] bg-white/5 border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-500">
+                            <i data-lucide="shield-check" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-black text-2xl mb-4 text-white uppercase tracking-tighter">Segurança</h4>
+                        <p class="text-slate-400 leading-relaxed text-sm font-medium">Apenas links de lojas oficiais e confiáveis para sua total tranquilidade.</p>
+                    </div>
+                    <div class="group p-10 rounded-[3rem] bg-white/5 border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+                        <div class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-500">
+                            <i data-lucide="zap" class="w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-black text-2xl mb-4 text-white uppercase tracking-tighter">Flash</h4>
+                        <p class="text-slate-400 leading-relaxed text-sm font-medium">Seja o primeiro a saber das promoções que duram poucos minutos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="py-32 px-6">
+            <div class="container max-w-4xl mx-auto">
+                <div class="relative bg-white/5 rounded-[4rem] p-8 md:p-20 text-center border border-white/10 overflow-hidden shadow-2xl">
+                    <div class="absolute top-0 right-0 w-96 h-96 bg-primary/10 blur-[120px] rounded-full translate-x-1/2 -translate-y-1/2"></div>
+                    <div class="relative z-10 space-y-10">
+                        <h2 class="font-black text-4xl md:text-6xl leading-tight text-white tracking-tighter uppercase">Pronto para economizar?</h2>
+                        <p class="text-slate-400 text-xl md:text-2xl max-w-2xl mx-auto">Junte-se a <span class="text-primary font-bold">50.000+ pessoas</span> que já economizam diariamente.</p>
+                        <a 
+                            href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/pgin30"
+                            target="_blank"
+                            class="inline-flex items-center justify-center gap-4 bg-primary hover:bg-primary/90 text-white px-12 py-8 rounded-full font-black text-3xl shadow-[0_0_60px_-15px_rgba(0,102,255,0.6)] transition-all hover:-translate-y-1 active:scale-95 group"
+                        >
+                            <i data-lucide="message-circle" class="w-10 h-10 group-hover:rotate-12 transition-transform"></i>
+                            ENTRAR NO GRUPO
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-20 border-t border-white/5 bg-black">
+        <div class="container max-w-6xl mx-auto px-6 text-center space-y-8">
+            <div class="flex items-center justify-center gap-4">
+                <div class="w-10 h-10 rounded-full overflow-hidden bg-primary/10 flex items-center justify-center border border-primary/20">
+                    <img src="https://i.postimg.cc/hGvkrsgG/Whats-App-Image-2026-04-23-at-19-42-55.jpg" alt="Logo" class="w-full h-full object-cover">
+                </div>
+                <span class="font-black text-white uppercase tracking-widest text-sm">Garimpo Shop - Melhores Ofertas</span>
+            </div>
+            <p class="text-xs text-slate-500 max-w-md mx-auto leading-relaxed">
+                © 2024 Garimpo Shop. Todos os direitos reservados. Monitoramento inteligente de preços em tempo real.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
